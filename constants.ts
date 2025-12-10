@@ -10,7 +10,7 @@
 
 // We prioritize the hardcoded key here to ensure your custom Maps key is used 
 // instead of the default environment key which might only support Gemini.
-export const API_KEY = "AIzaSyCfCfbCoRIPUcByBD5puZ2p5G3GhXnqVU8" || process.env.API_KEY; 
+export const API_KEY = "your API key" || process.env.API_KEY; 
 // --------------------------------------------------------------------------
 
 
